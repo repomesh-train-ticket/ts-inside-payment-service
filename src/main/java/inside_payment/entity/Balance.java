@@ -1,4 +1,4 @@
-package inside_payment.domain;
+package inside_payment.entity;
 
 import javax.validation.Valid;
 import javax.validation.constraints.NotNull;

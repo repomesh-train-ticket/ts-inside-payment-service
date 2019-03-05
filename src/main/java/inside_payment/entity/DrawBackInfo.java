@@ -1,4 +1,4 @@
-package inside_payment.domain;
+package inside_payment.entity;
 
 
 public class DrawBackInfo {

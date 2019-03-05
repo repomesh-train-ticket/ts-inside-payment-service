@@ -1,14 +1,15 @@
-package inside_payment.domain;
-
-import javax.xml.ws.soap.Addressing;
+package inside_payment.entity;
 
 
-public class AddMoneyInfo {
+public class CreateAccountInfo {
+
     private String userId;
+
+
+
     private String money;
 
-
-    public AddMoneyInfo(){}
+    public CreateAccountInfo(){}
 
     public String getUserId() {
         return userId;

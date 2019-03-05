@@ -1,15 +1,16 @@
-package inside_payment.domain;
+package inside_payment.entity;
 
+public class GetOrderResult {
 
-public class QueryOrderResult {
     private boolean status;
 
     private String message;
 
-    private String price;
+    private Order order;
 
-
-    public QueryOrderResult() {}
+    public GetOrderResult() {
+        //Default Constructor
+    }
 
     public boolean isStatus() {
         return status;
@@ -27,12 +28,11 @@ public class QueryOrderResult {
         this.message = message;
     }
 
-    public String getPrice() {
-        return price;
+    public Order getOrder() {
+        return order;
     }
 
-    public void setPrice(String price) {
-        this.price = price;
+    public void setOrder(Order order) {
+        this.order = order;
     }
-
 }

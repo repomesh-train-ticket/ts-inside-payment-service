@@ -1,15 +1,12 @@
-package inside_payment.domain;
+package inside_payment.entity;
 
 
-public class CreateAccountInfo {
-
+public class AddMoneyInfo {
     private String userId;
-
-
-
     private String money;
 
-    public CreateAccountInfo(){}
+
+    public AddMoneyInfo(){}
 
     public String getUserId() {
         return userId;

@@ -1,21 +1,21 @@
-package inside_payment.domain;
+package inside_payment.entity;
 
 import java.io.Serializable;
 
 
-public enum AddMoneyType implements Serializable {
-    A("Add Money",1),D("Draw Back Money",2);
+public enum  PaymentType implements Serializable {
+    P("Payment",1), D("Difference",2),O("Outside Payment",3),E("Difference & Outside Payment",4);
 
     private String name;
     private int index;
 
-    AddMoneyType(String name, int index) {
+    PaymentType(String name, int index) {
         this.name = name;
         this.index = index;
     }
 
     public static String getName(int index) {
-        for (AddMoneyType type : AddMoneyType.values()) {
+        for (PaymentType type : PaymentType.values()) {
             if (type.getIndex() == index) {
                 return type.name;
             }
