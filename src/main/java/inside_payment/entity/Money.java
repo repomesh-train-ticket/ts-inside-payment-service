@@ -9,7 +9,7 @@ import java.util.UUID;
 
 
 @Document(collection="addMoney")
-public class AddMoney {
+public class Money {
 
     @Valid
     @NotNull
@@ -26,7 +26,7 @@ public class AddMoney {
 
     @Valid
     @NotNull
-    private AddMoneyType type;
+    private MoneyType type;
 
     public String getId() {
         return id;
@@ -36,7 +36,7 @@ public class AddMoney {
         this.id = id;
     }
 
-    public AddMoney(){
+    public Money(){
         this.id = UUID.randomUUID().toString();
     }
 
@@ -56,11 +56,11 @@ public class AddMoney {
         this.money = money;
     }
 
-    public AddMoneyType getType() {
+    public MoneyType getType() {
         return type;
     }
 
-    public void setType(AddMoneyType type) {
+    public void setType(MoneyType type) {
         this.type = type;
     }
 }

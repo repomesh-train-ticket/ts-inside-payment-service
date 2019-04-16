@@ -1,15 +1,13 @@
 package inside_payment.entity;
 
 
-public class CreateAccountInfo {
+public class AccountInfo {
 
     private String userId;
 
-
-
     private String money;
 
-    public CreateAccountInfo(){}
+    public AccountInfo(){}
 
     public String getUserId() {
         return userId;

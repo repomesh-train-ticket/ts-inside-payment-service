@@ -3,19 +3,19 @@ package inside_payment.entity;
 import java.io.Serializable;
 
 
-public enum AddMoneyType implements Serializable {
+public enum MoneyType implements Serializable {
     A("Add Money",1),D("Draw Back Money",2);
 
     private String name;
     private int index;
 
-    AddMoneyType(String name, int index) {
+    MoneyType(String name, int index) {
         this.name = name;
         this.index = index;
     }
 
     public static String getName(int index) {
-        for (AddMoneyType type : AddMoneyType.values()) {
+        for (MoneyType type : MoneyType.values()) {
             if (type.getIndex() == index) {
                 return type.name;
             }
